@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="hero">
+  <nav class="public-nav"><div class="brand"><span class="brand-mark">VC</span><span>VolunteerConnect</span></div>
+  <div><a href="{% url 'login' %}" class="btn btn-outline-primary me-2">Log in</a><a href="{% url 'register' %}" class="btn btn-primary">Join the team</a></div></nav>
+  <div class="hero-grid"><div><span class="eyebrow">LIVE SHIFT COORDINATION</span><h1>Every volunteer.<br><span>Every shift. In sync.</span></h1><p>Plan community events, fill shifts, and coordinate volunteers in real time.</p><a href="{% url 'register' %}" class="btn btn-primary btn-lg">Get started</a></div>
+  <div class="hero-card"><div class="live-row"><span class="status-dot"></span><b>Live operations</b><small>Updated now</small></div><div class="hero-stats"><div><strong>48</strong><small>Volunteers</small></div><div><strong>12</strong><small>Open slots</small></div><div><strong>8</strong><small>Active shifts</small></div></div></div></div>
+</section>
+{% endblock %}

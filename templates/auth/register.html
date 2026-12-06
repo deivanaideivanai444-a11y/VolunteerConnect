@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="auth-page"><a class="brand auth-brand" href="{% url 'landing' %}"><span class="brand-mark">VC</span><span>VolunteerConnect</span></a><div class="auth-card wide"><h2>Create your account</h2><p>Join community shifts and live coordination.</p><form method="post" action="{% url 'register' %}">{% csrf_token %}
+{% if form.non_field_errors %}<div class="alert alert-danger" role="alert">{{ form.non_field_errors }}</div>{% endif %}
+{% for field in form %}
+  <div class="mb-3">
+    {{ field.label_tag }}{{ field }}
+    {% if field.errors %}<div class="text-danger small" role="alert">{{ field.errors }}</div>{% endif %}
+    {% if field.help_text %}<div class="form-text">{{ field.help_text }}</div>{% endif %}
+  </div>
+{% endfor %}
+<button type="submit" class="btn btn-primary w-100">Create account</button></form></div></div>
+{% endblock %}
